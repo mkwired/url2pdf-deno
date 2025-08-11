@@ -1,0 +1,10 @@
+.git
+.gitignore
+.dockerignore
+.vscode
+
+Dockerfile
+compose.yaml
+README.md
+*.test.ts
+LICENSE
